@@ -1,0 +1,109 @@
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Basic page setup */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  padding: 20px;
+  color: #333;
+}
+
+/* Headings */
+h1 {
+  color: #2c3e50;
+  font-size: 2em;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Container for both sections */
+div.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Form and list section layout */
+ul#list {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+ul#list li {
+  background-color: #ecf0f1;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  font-size: 1.1em;
+  line-height: 1.6;
+  display: flex;
+  justify-content: space-between;
+}
+
+ul#list li:nth-child(odd) {
+  background-color: #f9f9f9;
+}
+
+/* Button styling */
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 1em;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+/* Input field styling */
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+input[type="text"]:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+/* Button alignment */
+button {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Small screen (mobile) responsiveness */
+@media screen and (max-width: 600px) {
+  h1 {
+    font-size: 1.5em;
+  }
+
+  .container {
+    padding: 15px;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.2em;
+  }
+}
